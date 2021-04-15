@@ -19,7 +19,7 @@ Running _WPEFramework_ will activate the internal Controller plugin used for gen
 $ sudo "${THUNDER_INSTALL_DIR}/bin/WPEFramework
 ~~~~
 
-Note: You may need to set the LD_LIBRRY_PATH environment variable in order for WPEFramework to find the shared libraries.
+Note: You may need to set the **LD_LIBRARY_PATH** environment variable in order for WPEFramework to find the shared libraries.
 
 ~~~~
 export LD_LIBRARY_PATH=${THUNDER_INSTALL_DIR}/lib
