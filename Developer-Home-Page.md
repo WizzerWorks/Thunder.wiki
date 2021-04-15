@@ -25,7 +25,7 @@ Note: You may need to set the **LD_LIBRARY_PATH** environment variable in order 
 export LD_LIBRARY_PATH=${THUNDER_INSTALL_DIR}/lib
 ~~~~
 
-Note: You will need to specify the configuration script (i.e. **-c** option) since our "make install" instructions installed the software in the ${THUNDER_INSTALL_DIR} directory. Due to an issue with the installation commands, the **config.json** file is installed in _**${THUNDER_INSTALL_DIR}/**../etc**/WPEFramework/config.json**_.
+Note: You will need to specify the configuration script (i.e. **-c** option) since our "make install" instructions installed the software in the ${THUNDER_INSTALL_DIR} directory. Due to an issue with the installation commands, the **config.json** file is installed in _${THUNDER_INSTALL_DIR}/**../etc**/WPEFramework/config.json_.
 
 You should see something like the following text in a console window:
 
