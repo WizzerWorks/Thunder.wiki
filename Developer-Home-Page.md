@@ -16,7 +16,7 @@ The result of the build is an application, or runtime engine, that is used to re
 Running _WPEFramework_ will activate the internal Controller plugin used for general plugin registration and lifecycle management.
 
 ~~~~
-$ sudo "${THUNDER_INSTALL_DIR}/bin/WPEFramework
+$ sudo ${THUNDER_INSTALL_DIR}/bin/WPEFramework -c ${THUNDER_INSTALL_DIR}/../etc/WPEFramework/config.json
 ~~~~
 
 Note: You may need to set the **LD_LIBRARY_PATH** environment variable in order for WPEFramework to find the shared libraries.
@@ -24,6 +24,8 @@ Note: You may need to set the **LD_LIBRARY_PATH** environment variable in order 
 ~~~~
 export LD_LIBRARY_PATH=${THUNDER_INSTALL_DIR}/lib
 ~~~~
+
+Note: You will need to specify the configuration script (i.e. **-c** option) since our "make install" instructions installed the software in the ${THUNDER_INSTALL_DIR} directory. Due to an issue with the installation commands, the **config.json** file is installed in _**${THUNDER_INSTALL_DIR}/**../etc**/WPEFramework/config.json**_.
 
 You should see something like the following text in a console window:
 
