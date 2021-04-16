@@ -3,6 +3,8 @@ This page provides information on how to install and use Thunder (aka WPEFramewo
 # Table of Contents
  * [Build Instructions](#build-instructions)
  * [Executing Thunder](#executing-thunder)
+   * [Usage String](#usage-string)
+   * [Execute WPEFramework](#execute-wpeframework)
    * [Stopping Thunder](#stopping-thunder)
 
 # Build Instructions
@@ -12,6 +14,18 @@ Instructions for building Thunder may be found in the **README.md** file for the
 The result of the build is an application, or runtime engine, that is used to register plugins and manage RPC communication across the plugin interfaces. The application is called **WPEFramework** and can be found in the _**"${THUNDER_INSTALL_DIR}/bin"**_ directory.
 
 # Executing Thunder
+
+## Usage String
+
+The usage string for the WPEFramework application is:
+
+~~~~
+Usage: WPEFramework [-c <config file>] -b
+            -c <config file> Define the configuration file to use.
+            -b Run WPEFramework in the background.
+~~~~
+
+## Execute WPEFramework
 
 Running _WPEFramework_ will activate the internal Controller plugin used for general plugin registration and lifecycle management.
 
