@@ -106,4 +106,4 @@ You should see something like the following text in a console window:
 
 ## Stopping Thunder
 
-To stop the _WPEFramework_ application, you will need to kill the process (i.e. kill -0 <pid>).
+To stop the _WPEFramework_ application, you will need to kill the process (i.e. kill -9 <pid>).
