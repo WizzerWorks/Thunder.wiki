@@ -115,7 +115,7 @@ To test the WPEFramework application, you can send a RESTful API GET request to 
 
 <table>
 <tr>
-<th>Request</th>
+<th text-align: left>Request</th>
 </tr>
 <tr>
 <td>
