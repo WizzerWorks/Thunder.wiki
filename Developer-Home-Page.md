@@ -119,9 +119,9 @@ To test the WPEFramework application, you can send a RESTful API GET request to 
 </tr>
 <tr>
 <td>
-http://\\<Accessor\\>/Service/Controller/Plugins
+http://**Accessor**/Service/Controller/Plugins
 
-where \<Accessor\> is the IP address and port printed out in the console window when starting-up WPEFramework (see above). For example:
+where **Accessor** is the IP address and port printed out in the console window when starting-up WPEFramework (see above). For example:
 
 http://192.168.114.52:80/Service/Controller/Plugins
 </td>
