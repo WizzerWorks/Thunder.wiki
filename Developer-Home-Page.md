@@ -127,3 +127,25 @@ http://192.168.114.52:80/Service/Controller/Plugins
 </td>
 </tr>
 </table>
+
+<table>
+<tr>
+<th>Reply</th>
+<tr>
+<td>
+{
+    "plugins": [
+        {
+            "callsign": "Controller",
+            "classname": "Controller",
+            "state": "activated",
+            "processedrequests": 1,
+            "processedobjects": 0,
+            "observers": 0
+        }
+    ]
+}
+</td>
+</tr>
+<table>
+</table>
