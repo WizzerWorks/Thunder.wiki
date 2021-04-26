@@ -113,26 +113,16 @@ To stop the _WPEFramework_ application, you will need to kill the process (i.e. 
 
 To test the WPEFramework application, you can send a RESTful API GET request to it using Postman. Use the following request:
 
-<table>
-<tr>
-<th text-align: left>Request</th>
-</tr>
-<tr>
-<td>
+## Request
+
 http://Accessor/Service/Controller/Plugins
 
 where **Accessor** is the IP address and port printed out in the console window when starting-up WPEFramework (see above). For example:
 
 http://192.168.114.52:80/Service/Controller/Plugins
-</td>
-</tr>
-</table>
 
-<table>
-<tr>
-<th>Reply</th>
-<tr>
-<td>
+## Reply
+
 ~~~~
 {
     "plugins": [
@@ -148,6 +138,3 @@ http://192.168.114.52:80/Service/Controller/Plugins
 }
 ~~~~~
 </td>
-</tr>
-<table>
-</table>
