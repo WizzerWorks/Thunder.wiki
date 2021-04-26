@@ -125,4 +125,5 @@ where \<Accessor\> is the IP address and port printed out in the console window 
 
 http://192.168.114.52:80/Service/Controller/Plugins
 </td>
+</tr>
 </table>
