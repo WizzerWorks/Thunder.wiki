@@ -107,3 +107,21 @@ You should see something like the following text in a console window:
 ## Stopping Thunder
 
 To stop the _WPEFramework_ application, you will need to kill the process (i.e. kill -9 \<pid\>).
+
+# Testing Thunder
+
+To test the WPEFramework application, you can send a RESTful API GET request to it using Postman. Use the following request:
+
+<table>
+<tr>
+<th>Request</th>
+</tr>
+<tr>
+<td>
+http://<Accessor>/Service/Controller/Plugins
+
+where <Accessor> is the IP address and port printed out in the console window when starting-up WPEFramework (see above). For example:
+
+http://192.168.114.52:80/Service/Controller/Plugins
+</td>
+</table>
