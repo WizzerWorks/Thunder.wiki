@@ -133,6 +133,7 @@ http://192.168.114.52:80/Service/Controller/Plugins
 <th>Reply</th>
 <tr>
 <td>
+~~~~
 {
     "plugins": [
         {
@@ -145,6 +146,7 @@ http://192.168.114.52:80/Service/Controller/Plugins
         }
     ]
 }
+~~~~~
 </td>
 </tr>
 <table>
