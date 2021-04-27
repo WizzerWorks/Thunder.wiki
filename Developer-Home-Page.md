@@ -7,6 +7,7 @@ This page provides information on how to install and use Thunder (aka WPEFramewo
    * [Execute WPEFramework](#execute-wpeframework)
    * [Stopping Thunder](#stopping-thunder)
  * [Testing Thunder](#testing-thunder)
+   * [List Plugins](#list-plugins)
 
 # Build Instructions
 
@@ -111,30 +112,36 @@ To stop the _WPEFramework_ application, you will need to kill the process (i.e. 
 
 # Testing Thunder
 
-To test the WPEFramework application, you can send a RESTful API GET request to it using Postman. Use the following request:
+To test the WPEFramework application, you can send a RESTful API GET request to it using Postman.
 
-## Request
+## List Plugins
 
+Use the following request to list the registered plugins:
+
+~~~~
 http://Accessor/Service/Controller/Plugins
+~~~~
 
 where **Accessor** is the IP address and port printed out in the console window when starting-up WPEFramework (see above). For example:
 
 http://192.168.114.52:80/Service/Controller/Plugins
 
-## Reply
+### Reply
+
+The reply to the request should look something like:
 
 ~~~~
 {
-    "plugins": [
-        {
-            "callsign": "Controller",
-            "classname": "Controller",
-            "state": "activated",
-            "processedrequests": 1,
-            "processedobjects": 0,
-            "observers": 0
-        }
-    ]
+  "plugins": [
+      {
+          "callsign": "Controller",
+          "classname": "Controller",
+          "state": "activated",
+          "processedrequests": 1,
+          "processedobjects": 0,
+          "observers": 0
+      }
+  ]
 }
 ~~~~~
 </td>
