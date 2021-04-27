@@ -128,7 +128,7 @@ http://192.168.114.52:80/Service/Controller/Plugins
 
 ### Reply
 
-The reply to the request should look something like:
+This GET request should reply with the list of plugins that have been registered with the WPEFramework.  For example:
 
 ~~~~
 {
