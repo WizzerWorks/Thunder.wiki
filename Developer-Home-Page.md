@@ -119,7 +119,7 @@ To test the WPEFramework application, you can send a RESTful API GET request to 
 Use the following request to list the registered plugins:
 
 ~~~~
-http://Accessor/Service/Controller/Plugins
+http://\<Accessor\>/Service/Controller/Plugins
 ~~~~
 
 where **Accessor** is the IP address and port printed out in the console window when starting-up WPEFramework (see above). For example:
