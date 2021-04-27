@@ -135,14 +135,17 @@ This GET request should reply with the list of plugins that have been registered
 ~~~~
 {
   "plugins": [
-      {
-          "callsign": "Controller",
-          "classname": "Controller",
-          "state": "activated",
-          "processedrequests": 1,
-          "processedobjects": 0,
-          "observers": 0
-      }
+    {
+      "callsign":"Controller",
+      "classname":"Controller",
+      "configuration":
+        {
+          "subsystems":null,
+          "resumes":null
+        },
+      "state":"activated",
+      "observers":0
+    }
   ]
 }
 ~~~~~
