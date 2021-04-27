@@ -8,6 +8,7 @@ This page provides information on how to install and use Thunder (aka WPEFramewo
    * [Stopping Thunder](#stopping-thunder)
  * [Testing Thunder](#testing-thunder)
    * [List Plugins](#list-plugins)
+ * [Configuration](#configuration)
 
 # Build Instructions
 
@@ -144,4 +145,17 @@ This GET request should reply with the list of plugins that have been registered
   ]
 }
 ~~~~~
-</td>
+
+# Configuration
+
+By default, the WPEFramework application is expecting to find the _**/etc/WPEFramework/config**_ configuration file. Otherwise, you can pass in a file using the "_-c <config file>_" option.
+
+# Installation
+
+To install WPEFramewok on Ubuntu 18.04 LTS, do the following:
+
+~~~~~
+sudo make install
+~~~~~
+
+The shared libraries will be installed in _**/usr/local/lib**_ and the executable will be installed in _**/usr/local/bin**_ by default.
