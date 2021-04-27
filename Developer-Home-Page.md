@@ -47,64 +47,65 @@ Note: You will need to specify the configuration script (i.e. **-c** option) sin
 You should see something like the following text in a console window:
 
 ~~~~
-[Singleton.h:96](SingletonType)<28764><1>: Singleton constructing TraceUnit
-[Singleton.h:96](SingletonType)<28764><1>: Singleton constructing TimerType<WPEFramework::RPC::ProcessShutdown>
-[       1652 us] Binder: [127.0.0.1:80]
-[TraceUnit.cpp:54](TraceBuffer)<28764><1>: Opened a file to stash my traces at: /tmp/tracebuffer [8056] and doorbell: /tmp/tracebuffer.doorbell
-[       2489 us] WPEFramework
-[       2530 us] Starting time: Thu, 15 Apr 2021 22:46:09 GMT
-[       2540 us] Process Id:    28764
-[Singleton.h:96](SingletonType)<28764><1>: Singleton constructing ResourceMonitor
-[NetworkInfo.cpp:956](RequestUpdate)<28764><1>: NetworkInfo: Requesting interface information update via Netlink...
-[Singleton.h:96](SingletonType)<28764><1>: Singleton constructing IPNetworks
-[       4108 us] SystemId:      WPElN6Ae6R7
-[       4127 us] Tree ref:      engineering_build_for_debug_purpose_only
-[       4135 us] Build ref:     engineering_build_for_debug_purpose_only
-[       4143 us] Version:       1.0.
-[       4152 us] Traces:        /media/workarea/msm/Projects/thunder/install/../etc/WPEFramework/config.json
-[       4165 us] Forcing the network to IPv4 only.
-[NetworkInfo.cpp:589](Read)<28764><1>: IPAddressModify: Request failed with code -1
-[       4405 us] Interface [lo], fully functional
-[Library.cpp:53](Library)<28764><1>: Loaded library: /media/workarea/msm/Projects/thunder/install/lib/wpeframework/proxystubs/libWPEFrameworkProxyStubs.so
-[VirtualInput.cpp:732](IPCUserInput)<28764><1>: Constructing IPCUserInput for /tmp/keyhandler on /tmp/keyhandler
-[VirtualInput.h:876](Initialize)<28764><1>: Creating a IPC Channel for key communication. 0
-[VirtualInput.h:887](Initialize)<28764><1>: Opening VirtualInput /tmp/keyhandler|0766
-[       7743 us] WPEFramework actively listening.
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 0
-[       8079 us] EVENT: Platform
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 1
-[       8150 us] EVENT: Security
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 2
-[       8171 us] EVENT: Network
-[       8189 us] Accessor: http://127.0.0.1/Service
-[       8204 us] Interface IP: 127.0.0.1
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 3
-[      28561 us] EVENT: Identifier: WPElN6Ae6R7
-[      28575 us] EVENT: Architecture: x86_64
-[      28579 us] EVENT: Chipset:  Intel(R) Core(TM) i7-4770 CPU @ 3.40GHz
-[      28582 us] EVENT: FirmwareVersion: 4.15.0-140-generic
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 4
-[      28641 us] EVENT: Graphics
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 5
-[      28656 us] EVENT: Internet [127.0.0.1]
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 6
-[      28668 us] EVENT: TimeZone: , Country: , Region: , City: 
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 7
-[      28710 us] EVENT: Time: Thu, 15 Apr 2021 22:46:09 GMT
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 8
-[      28727 us] EVENT: Provisioning
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 9
-[      28740 us] EVENT: Decryption
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 10
-[      28772 us] EVENT: WebSource
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 11
-[      28784 us] EVENT: Streaming
-[Controller.cpp:53](SubSystems)<28764><1>: Setting the default SubSystem: 12
-[      28814 us] EVENT: Bluetooth
-[      28858 us] Activated plugin [Controller]:[Controller]
-[SocketPort.cpp:747](ConstructSocket)<28764><1>: Error binding socket to port 80. BIND. Error 13: Permission denied
-[      29023 us] Activating plugin [Controller]:[Controller]
-[Controller.cpp:518](SubSystems)<28764><1>: Sending out a SubSystem change notification. {"subsystems":{"Platform":true,"Security":true,"Network":true,"Identifier":true,"Graphics":true,"Internet":true,"Location":true,"Time":true,"Provisioning":true,"Decryption":true,"WebSource":true,"Streaming":true,"Bluetooth":true}}
+[Singleton.h:96](SingletonType)<23525><1>: Singleton constructing TraceUnit
+[Singleton.h:96](SingletonType)<23525><1>: Singleton constructing TimerType<WPEFramework::RPC::ProcessShutdown>
+[        667 us] Binder: [127.0.0.1:80]
+[TraceUnit.cpp:54](TraceBuffer)<23525><1>: Opened a file to stash my traces at: /tmp/tracebuffer [8056] and doorbell: /tmp/tracebuffer.doorbell
+[       1036 us] WPEFramework
+[       1056 us] Starting time: Tue, 27 Apr 2021 19:24:31 GMT
+[       1059 us] Process Id:    23525
+[Singleton.h:96](SingletonType)<23525><1>: Singleton constructing ResourceMonitor
+[NetworkInfo.cpp:956](RequestUpdate)<23525><1>: NetworkInfo: Requesting interface information update via Netlink...
+[Singleton.h:96](SingletonType)<23525><1>: Singleton constructing IPNetworks
+[       1640 us] SystemId:      WPElN6Ae6R7
+[       1644 us] Tree ref:      engineering_build_for_debug_purpose_only
+[       1645 us] Build ref:     engineering_build_for_debug_purpose_only
+[       1657 us] Version:       1.0.
+[       1659 us] Traces:        /media/workarea/msm/Projects/thunder/install/../etc/WPEFramework/config.json
+[       1662 us] Forcing the network to IPv4 only.
+[NetworkInfo.cpp:589](Read)<23525><1>: IPAddressModify: Request failed with code -17
+[       1731 us] Interface [lo], fully functional
+[Library.cpp:53](Library)<23525><1>: Loaded library: /media/workarea/msm/Projects/thunder/install/lib/wpeframework/proxystubs/libWPEFrameworkProxyStubs.so
+[SocketPort.cpp:642](ConstructSocket)<23525><1>: Found out domain path already exists, deleting: /tmp/communicator
+[VirtualInput.cpp:732](IPCUserInput)<23525><1>: Constructing IPCUserInput for /tmp/keyhandler on /tmp/keyhandler
+[VirtualInput.h:876](Initialize)<23525><1>: Creating a IPC Channel for key communication. 0
+[VirtualInput.h:887](Initialize)<23525><1>: Opening VirtualInput /tmp/keyhandler|0766
+[SocketPort.cpp:642](ConstructSocket)<23525><1>: Found out domain path already exists, deleting: /tmp/keyhandler
+[       3553 us] WPEFramework actively listening.
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 0
+[       3682 us] EVENT: Platform
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 1
+[       3708 us] EVENT: Security
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 2
+[       3719 us] EVENT: Network
+[       3729 us] Accessor: http://127.0.0.1/Service
+[       3735 us] Interface IP: 127.0.0.1
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 3
+[      21254 us] EVENT: Identifier: WPElN6Ae6R7
+[      21275 us] EVENT: Architecture: x86_64
+[      21280 us] EVENT: Chipset:  Intel(R) Core(TM) i7-4770 CPU @ 3.40GHz
+[      21283 us] EVENT: FirmwareVersion: 4.15.0-140-generic
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 4
+[      21337 us] EVENT: Graphics
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 5
+[      21363 us] EVENT: Internet [127.0.0.1]
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 6
+[      21379 us] EVENT: TimeZone: , Country: , Region: , City: 
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 7
+[      21402 us] EVENT: Time: Tue, 27 Apr 2021 19:24:31 GMT
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 8
+[      21427 us] EVENT: Provisioning
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 9
+[      21451 us] EVENT: Decryption
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 10
+[      21482 us] EVENT: WebSource
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 11
+[      21504 us] EVENT: Streaming
+[Controller.cpp:53](SubSystems)<23525><1>: Setting the default SubSystem: 12
+[      21524 us] EVENT: Bluetooth
+[      21549 us] Activated plugin [Controller]:[Controller]
+[      21689 us] Activating plugin [Controller]:[Controller]
+[Controller.cpp:518](SubSystems)<23525><1>: Sending out a SubSystem change notification. {"subsystems":{"Platform":true,"Security":true,"Network":true,"Identifier":true,"Graphics":true,"Internet":true,"Location":true,"Time":true,"Provisioning":true,"Decryption":true,"WebSource":true,"Streaming":true,"Bluetooth":true}}
 ~~~~
 
 ## Stopping Thunder
